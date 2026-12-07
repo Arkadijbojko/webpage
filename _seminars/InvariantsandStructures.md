@@ -14,6 +14,29 @@ _Coorganized with [Emile Bouaziz](https://www.simis.cn/emile-bouaziz-2/)_ <br>
 &nbsp;
 
 
+
+
+[Marc Besson](https://ymsc.tsinghua.edu.cn/en/info/1035/3141.htm), SIMIS <br>
+_12/10, SIMIS room 1110_
+
+**Nonreduced Finkelberg-Mirkovic Schubert Schemes**<br>
+I will discuss recent work joint with J. Hong and H. Yu, in which we study spherical Schubert varieties and Finkelberg-Mirkovic Schubert schemes. We develop a criterion (theta-minimality) which allows us to effectively compare Zariski tangent spaces of Schubert varieties and FM Schubert schemes at torus fixed points. We classify theta-minimal pairs in all types. As a corollary, we show that FM Schubert schemes are nonreduced in many cases; for instance every nontrivial FM Schubert scheme for type E8 is nonreduced.
+
+<br/>
+<br/>
+
+
+
+
+
+ 
+
+
+
+## Past talks <br>
+&nbsp;
+
+
 [Maxim Gritskov](https://scholar.google.com/citations?user=-NvlulwAAAAJ&hl=ru), SIMIS <br>
 _11/19, SIMIS room 1110_
 
@@ -26,24 +49,6 @@ In this talk, I will make this connection explicit for current–current deforma
 <br/>
 
 
-
-[Pim Spelier](https://sites.google.com/view/pim-spelier/home), Utrecht University <br>
-_postponed_
-
-**Log Donaldson-Thomas invariants of log Calabi-Yau 4-folds**<br>
-Donaldson-Thomas invariants of Calabi-Yau 4-folds count subschemes (up to dimension 2) using the (−2)-shifted symplectic structure on their moduli spaces. I will explain how to extend this theory to the logarithmic setting: to smooth log Calabi–Yau 4-folds and to smooth CY4s degenerating to a normal crossings fibre. Using log geometry and derived algebraic geometry, we construct a (−2)-shifted symplectic structure on derived log Hilbert schemes of points. This gives log DT4 invariants with tautological insertions that are invariant under deformation, including degeneration. We then prove a degeneration formula for points: the tautological invariants of a smooth Calabi-Yau 4-fold equal the product of the log invariants of the components of a degenerate fibre. I will give some examples of what the formula says, among others, for degenerations of abelian 4-folds. Finally, a virtual Lefschetz theorem for points (joint with Martijn Kool) proves a conjecture on log tautological point counts when the line bundle is very ample.
-
-<br/>
-<br/>
-
-
-
- 
-
-
-
-## Past talks <br>
-&nbsp;
 
 
 [Šarūnas Kaubrys](https://sarkbr.github.io/), Kavli IPMU <br> 
